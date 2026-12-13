@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "minecraft:block/smooth_stone",
+    "north": "minecraft:block/smooth_stone",
+    "west": "minecraft:block/smooth_stone",
+    "east": "minecraft:block/smooth_stone",
+    "south": "minecraft:block/smooth_stone",
+    "up": "minecraft:block/polished_deepslate",
+    "down": "minecraft:block/smooth_stone"
+  }
+}

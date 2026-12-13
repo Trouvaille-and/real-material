@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:bricks"
+    },
+    {
+      "item": "real_material:mortar"
+    }
+  ],
+  "result": {
+    "id": "real_material:mortared_bricks",
+    "count": 2
+  }
+}

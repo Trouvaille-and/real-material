@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "minecraft:block/bricks",
+    "north": "minecraft:block/smoker_front",
+    "west": "minecraft:block/bricks",
+    "east": "minecraft:block/bricks",
+    "south": "minecraft:block/bricks",
+    "up": "minecraft:block/terracotta",
+    "down": "minecraft:block/bricks"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "real_material:crucible_furnace",
+    "real_material:kiln",
+    "real_material:casting_table",
+    "real_material:workshop_anvil",
+    "real_material:drawplate",
+    "real_material:mortared_bricks"
+  ]
+}

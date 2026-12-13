@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "real_material:clinker"
+    }
+  ],
+  "result": {
+    "id": "real_material:cement",
+    "count": 2
+  }
+}

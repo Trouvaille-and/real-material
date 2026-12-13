@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "minecraft:block/smoker_side",
+    "north": "minecraft:block/blast_furnace_front",
+    "west": "minecraft:block/smoker_side",
+    "east": "minecraft:block/smoker_side",
+    "south": "minecraft:block/smoker_side",
+    "up": "minecraft:block/blast_furnace_top",
+    "down": "minecraft:block/smoker_side"
+  }
+}
