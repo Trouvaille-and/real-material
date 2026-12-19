@@ -12,16 +12,29 @@ tasks.named('jar', Jar) {
 }
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
 
+sourceSets {
+    integration {
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+}
+
 neoForge {
     version = '21.1.268'
     runs {
         client { client() }
         gameTestServer {
             type = 'gameTestServer'
+            gameDirectory = layout.buildDirectory.dir('gametest').get().asFile
             systemProperty 'neoforge.enabledGameTestNamespaces', 'real_material'
         }
     }
     mods {
-        real_material { sourceSet sourceSets.main }
+        real_material {
+            sourceSet sourceSets.main
+            if (gradle.startParameter.taskNames.any { it.endsWith('runGameTestServer') }) {
+                sourceSet sourceSets.integration
+            }
+        }
     }
 }

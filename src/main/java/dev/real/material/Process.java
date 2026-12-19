@@ -23,6 +23,9 @@ record Process(String id, String station, double celsius, int ticks, List<Part> 
             smelt("raw_copper", Items.RAW_COPPER),
             smelt("copper_ore", Items.COPPER_ORE),
             smelt("deepslate_copper_ore", Items.DEEPSLATE_COPPER_ORE),
+            reduceIron("raw_iron", Items.RAW_IRON),
+            reduceIron("iron_ore", Items.IRON_ORE),
+            reduceIron("deepslate_iron_ore", Items.DEEPSLATE_IRON_ORE),
             new Process("bronze", "crucible_furnace", 950, 120, List.of(part("rough_copper",9),part("tin_ingot",1)), List.of(part("bronze_ingot",10))),
             new Process("brass", "crucible_furnace", 930, 120, List.of(part(Items.COPPER_INGOT,7),part("zinc_ingot",3)), List.of(part("brass_ingot",10))),
             new Process("steel", "crucible_furnace", 1500, 160, List.of(part(Items.IRON_INGOT,9),part(Items.CHARCOAL,1)), List.of(part("steel_ingot",9))),
@@ -41,6 +44,11 @@ record Process(String id, String station, double celsius, int ticks, List<Part> 
     private static Process smelt(String id, Item ore) {
         return new Process(id, "crucible_furnace", 1100, 100, List.of(part(ore, 1), part(Items.CHARCOAL, 1)),
                 List.of(part("rough_copper", 1), part("slag", 1)));
+    }
+
+    private static Process reduceIron(String id, Item ore) {
+        return new Process(id, "crucible_furnace", 1400, 140, List.of(part(ore, 1), part(Items.CHARCOAL, 1)),
+                List.of(part(Items.IRON_INGOT, 1), part("slag", 1)));
     }
 
     boolean smeltingCopper() {

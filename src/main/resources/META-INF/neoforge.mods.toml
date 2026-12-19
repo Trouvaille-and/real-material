@@ -5,6 +5,7 @@ license="All Rights Reserved"
 modId="real_material"
 version="0.1.0"
 displayName="REAL · 材料与加工"
+logoFile="real-icon.png"
 description="冶炼、合金、烧制与材料成型"
 [[dependencies.real_material]]
 modId="neoforge"
